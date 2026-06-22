@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #020024;
+background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(160, 170, 250, 1) 100%);
+}
+
+.clear-btn{
+   background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(160, 170, 250, 1) 100%);
+    display: block;
+   color: white;
+   margin-top: 10px;
+    width: 220px;
+    height: 35px;
+    font-size: 30px;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+
+}
+
+.main-container{
+
+
+
+    height: 700px;
+    width: 500px;
+    margin: 200px;
+    padding: 30px;
+
+}
+.input-total{
+     color: rgb(253, 251, 251);
+  border: 2px solid #8707ff;
+  border-radius: 10px;
+  padding: 10px 25px;
+  background: transparent;
+  width: 160px;
+  height: 30px;
+  font-size: 30px;
+
+}
+.calculation-btn  button{
+    font-size: 20px;
+    width: 50px;
+    height: 37px;
+    gap: 10px;
+    margin-top: 10px;
+    margin-right: 1px;
+    
+}
+
+.btnList {
+    display: grid;
+    grid-template-columns: repeat(3, 0.15fr);
+    gap: 10px;
+    margin-top: 10px;
+
+
+
+
+}
+
+.btnList button{
+    width: 50px;
+    height: 37px;
+}
+.count-total{
+    margin-top: 10px;
+    width: 220px;
+    height: 35px;
+    font-size: 30px;
+    text-align: center;
+
+}
+
+
+
+
+
